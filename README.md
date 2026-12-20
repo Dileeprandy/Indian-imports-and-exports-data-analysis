@@ -1,5 +1,4 @@
 # Indian-imports-and-exports-data-analysis
-Project Objective:
 The main objective of this project is to analyze India’s imports and exports across different countries and time periods using data analytics techniques. It aims to identify key trading partners, major commodities, and trends in international trade, and present them through clear visualizations.
 Problem:
 India has complex trade relationships with many countries, but the data is large and difficult to understand in raw form. It is challenging to identify which countries contribute most to imports and exports, how trade changes over time, and whether India is facing a trade deficit or surplus. Without proper analysis, it becomes hard to gain useful insights for decision-making.
